@@ -1,0 +1,52 @@
+{
+  "name": "negarafarin-showcase-core",
+  "version": "1.0.0",
+  "description": "Headless functional core of NegarAfarin samples & products system: upload (ZIP/HTML/MHTML), security scanning/tests and isolated preview — no UI, no CSS, no framework.",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    },
+    "./server": {
+      "types": "./dist/server/handlers.d.ts",
+      "default": "./dist/server/handlers.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "server",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "verify": "npm run build && node scripts/verify.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "headless",
+    "zip-upload",
+    "security-scan",
+    "sandbox-preview",
+    "webgl-showcase",
+    "negarafarin"
+  ]
+}
